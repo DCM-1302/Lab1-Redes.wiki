@@ -1,5 +1,5 @@
 # Introducción
-
+Las redes son de las infraestructuras más relevantes en la era actual. Esto debido a como han sido de vital importancia para las comunicaciones y la información en la época moderna. Siendo el protocolo IPv4, a pesar de estarse desfasando con el avance de la tecnología, uno de los aspectos más relevantes para el flujo de datos y comunicación dentro de las redes. En este laboratorio se planea abordar varios conceptos relevantes a la configuración haciendo uso de IPv4, incluyendo el uso de servicios como el DHCP y comprender su uso para el desarrollo de una red confiable. 
 
 # Objetivos
 * Recordar los conceptos relacionados con redes LAN e IPv4.
@@ -12,7 +12,7 @@
 * Presentar una documentación del desarrollo del laboratorio en Bitbucket/github.
 
 # 1)	Síntesis de la metodología seguida para el montaje:
-
+Para este procedimiento, se creó una tabla de direccionamiento con base en las especificaciones dadas en el documento, haciendo uso de Subneteo sobre todo para las intranets, ya que hacen uso de VLANs. Después se hizo uso del programa Cisco Packet Tracer para simular el montaje y configuración que se pedían. Para esta simulación, se usó el modelo 2811 para los routers y 2960 para los switches.
 
 ## A. Montaje de la topología en cisco packet tracer:
  
@@ -20,6 +20,7 @@
 
 
 ## B. Configuración del direccionamiento ip para los dispositivos vinculados a la red empresarial:
+En esta fase, se accedió a cada switch y se utilizó el comando “configure terminal” para configurarlos. Se les configuró la seguridad y encriptación de contraseñas, además de configurarse las VLANs para cada intranet haciendo uso del comando correspondiente dentro del switch y se les asignó la IP correspondiente con la tabla de Subneteo.
 
 ### Switch Bogotá:
 

@@ -26,6 +26,10 @@ En esta fase, se accedió a cada switch y se utilizó el comando “configure te
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/3e5e08ab-987e-49a8-aead-e50620f26bc6)
 
+Después de la configuración de las VLANs se estableció una comunicación entre las intranets creadas. Para la intranet de Bogotá, se hizo uso de un solo router, en el cual se configuraron las VLANs de la intranet haciendo uso de los comandos “interface fa0/0.x” y “encapsulation dot1q xx” para crear una subinterfaz para cada VLAN, y también permitiendo la comunicación entre ellas.
+
+Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se habilitó la función de enrutamiento y se crearon las VLANs de la intranet. Además de esto, se trunkaron los puertos del switch para habilitar la comunicación entre VLANs.
+
 
 ### Swicth Madrid:
 

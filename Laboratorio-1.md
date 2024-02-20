@@ -54,11 +54,13 @@ Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se h
 ## C. Configuración de servicios
 
 ### DNS:
+Para la configuración del servicio DNS se usó el servidor que se encuentra en la sección DMZ, utilizando la dirección IP del servidor de web adjacente para el dominio de la página web.
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/12755edc-d314-4b51-994b-a5e9b58c6df2)
 
  
 ### Web:
+Se utilizó el llamado servidor de web dentro de la subred DMZ para almacenar dentro la página web de la empresa, la cual será distribuida con ayuda del servidor DNS.
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/027670ef-2e3e-456d-8644-51c241d3f2bf)
 
@@ -67,6 +69,7 @@ Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se h
 
  
 ### DHCP:
+Para la asignación de las direcciones IP dentro de los dispositivos se usó el direccionamiento dinámico a través del servicio DHCP. En este simplemente se configuraron los parámetros de cada subred y se les asignó a su correspondiente VLAN. Gracias a esto se simplificó el direccionamiento de cada dispositivo y se garantizó su acceso al servidor DNS.
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/80f27915-e826-4858-a687-6b51fa99e327)
 
@@ -122,6 +125,7 @@ Acceso al servidor web por método HTTP:
 
  
 ### Access list:
+Para configurar del Access list, se usaron los switches R1_BOG y R2_ESP, ya que son los switches más cercanos a cada intranet. Utilizando el comando “access-list 100 deny tcp” y “access-list permit tcp” se configuró el acceso al IP del servidor web, permitiendo así que solo las VLANs de invitado sean capaces de permitir paquetes a través del puerto 80 y viceversa con la VLAN interna. Además se usó el comando “permit any any” para que el resto de paquetes que no se incluyan en esta regla puedan fluir sin problemas. 
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/6cc2beda-bc21-4776-89ff-f4b4cc325f12)
 

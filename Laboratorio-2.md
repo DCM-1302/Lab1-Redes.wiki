@@ -147,7 +147,9 @@ y/o rutas estáticas y redistribución entre protocolos?
 * Otro reto presentado en el desarrollo de esta topología fue con respecto al método de los túneles ya que al principio se presentaron errores en que no se podía transferir un paquete desde ipv4 a ipv6 y a pesar de que la conexión estaba bien aplicada y realizada hubo un error a la hora de digitar los comandos ya que faltaron varias asociaciones en la parte del tunneling con las direcciones ipv6 y esto causaba el mal funcionamiento del paso de los paquetes en ipv6.
 
 # Conclusiones
+Para concluir, el manejo de las conexiones ipv4 con ipv6 resultaron exitosas gracias a que se ha implementado el método de subnetting tanto en IPv6 como en IPv4 con el fin de mejorar la administración de direcciones IP en nuestra red. Esta práctica garantiza una asignación más eficiente de direcciones y simplifica la comunicación entre dispositivos ubicados en las sedes y en cada una de las vlans e intranets para garantizar un buen funcionamiento de toda la topología de la red empresarial.
 
+Este ejercicio no solo ha demostrado nuestra capacidad para diseñar y administrar redes empresariales de forma eficiente, sino que también ha resaltado la importancia de adaptarse a las necesidades cambiantes de la empresa y aprovechar las tecnologías más actuales para mejorar la comunicación y la eficiencia operativa. La experiencia adquirida en este laboratorio refuerza nuestra confianza en abordar desafíos similares en entornos empresariales futuros, manteniendo un enfoque proactivo y orientado a resultados.
 
 # 
 ### Video y Configuraciones

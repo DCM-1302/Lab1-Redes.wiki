@@ -94,6 +94,11 @@ Para la configuración del servicio DNS se usaron dos servidores que se encuentr
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/9da21d42-d493-4792-a7dd-d3c29148c352)
 
 ## Access Lists
+Para la configuración de los acl se usaron los routers más cercanos a cada intranet, es decir, R1_BOG y el R2_ESP. Utilizando el comando “access-list 100 deny tcp” y “access-list permit tcp” se configuró el acceso al IP del servidor web, permitiendo así la filtración de los paquetes que se envían dependiendo del puerto y tipo de vlan. Además se usó el comando “permit any any” para que el resto de paquetes que no se incluyan en esta regla puedan fluir sin problemas.
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/82fcf26c-1bfd-410a-8e58-c4d7e11f1556)
+
+
 
 # Resultados y Análisis
 **Prueba de conectividad:**
@@ -120,6 +125,9 @@ y/o rutas estáticas y redistribución entre protocolos?
 * En el caso del MLS que no admite EIGRP, se configura OSPF en este dispositivo para garantizar la conectividad y enrutamiento adecuados dentro de la red. Además, se realiza la redistribución de rutas en el router designado como R2-esp, que actúa como un puente entre los protocolos de enrutamiento IPv4 e IPv6, asegurando una integración efectiva y coherente entre ambos entornos de red.
 
 # Retos
+* Durante el desarrollo de las configuraciones de los dispositivos presentes en la topología, se presentó cierta dificultad a la hora de trabajar con el switch número 3560 de capa tres ya que este dispositivo en particular presentó una configuración más complicada debido a las múltiples funcionalidades y papeles que este dispositivo puede aplicar en una topología y de ahí precisamente fue un reto el configurarlo específicamente para que este switch de capa 3 hiciera también funciones de switches de capa 2, vlans, routing capa 2 e ip.
+
+* Otro reto presentado en el desarrollo de esta topología fue con respecto al método de los túneles ya que al principio se presentaron errores en que no se podía transferir un paquete desde ipv4 a ipv6 y a pesar de que la conexión estaba bien aplicada y realizada hubo un error a la hora de digitar los comandos ya que faltaron varias asociaciones en la parte del tunneling con las direcciones ipv6 y esto causaba el mal funcionamiento del paso de los paquetes en ipv6.
 
 # Conclusiones
 

@@ -103,6 +103,19 @@ Se conectaron las dos redes a través del protocolo OSPF. Utilizando este tanto 
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/31af8948-4686-450c-985f-e5fb58c0cd99)
 
+### Configuración OSPF
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/cb569864-eb0b-4ebf-ae08-b1648ba3bf22)
+
+En cada router, se accede al modo de configuración global usando la Configuración de la terminal.
+Se utiliza el comando router ospf [process-id] para configurar OSPF, donde [process-id] es un número único que identifica el proceso OSPF en el router.
+Se Asigna un ID de router único utilizando router-id [router-id].
+Se Define las redes que ospf anunciará usando network [network-address] [wildcard-mask] area [area-id]. Aquí, [network-address] y [wildcard-mask] se refieren a la dirección de red y la máscara de subred, respectivamente, mientras que [area-id] representa el ID del área ospf.
+Si es necesario, se debe de configurar rutas estáticas en cada router con el comando ip route [destination-network] [subnet-mask] [next-hop-address] para alcanzar redes específicas fuera del dominio ospf.
+Se verifica la conexión entre los routers ospf utilizando show ip ospf neighbor y asegúrate de que las rutas ospf están en la tabla de enrutamiento con show ip route.
+Y finalmente se exporta la configuración ejecutando show running-config en cada router y guarda la salida en un archivo .txt según los requisitos del laboratorio.
+
+
 
 ## DNS
 Para la configuración del servicio DNS se usaron dos servidores que se encuentran en la sección DMZ. Con el DNS Server proveyendo el servicio utilizando la dirección del servidor adyacente, mientras que el otro se encarga de almacenar la página web empresarial y se encuentra dentro de la subred de DNS 

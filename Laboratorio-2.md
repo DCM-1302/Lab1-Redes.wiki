@@ -13,6 +13,16 @@ En la siguiente práctica de administración de redes del segundo corte abordare
 * Sustentar los resultados obtenidos en la práctica por medio de un video.
 * Presentar una documentación del desarrollo del laboratorio en Bitbucket/Github.
 
+# Metodologías
+El procedimiento inicial, consiste en la creación de la tabla de direcciones IP primero, para luego crear la topología que se va a emplear en Cisco Packet Tracer con base en el diseño del documento. Este diseño usará enrutadores 2811 y conmutadores 2960, junto con la inclusión de servidores, teléfonos IP e impresoras. 
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/07ec0c98-adf4-4b2f-92c1-445b50197a39)
+
+## Nuestra topología de Red:
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f3670711-7bad-4f70-97cd-6f441e66f262)
+
+## Direccionamiento
+
+
 # 
 ### Video y Configuraciones
 [Config Switches lab2.txt](https://github.com/DCM-1302/Lab1-Redes/files/14891798/Config.Switches.lab2.txt)

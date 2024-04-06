@@ -89,3 +89,4 @@ Método HTTPS:
 # 
 ### Video y Configuraciones
 [Config Switches lab2.txt](https://github.com/DCM-1302/Lab1-Redes/files/14891798/Config.Switches.lab2.txt)
+[Video](https://youtu.be/TManQRJTgkU?si=SP3dlpMMeUzv_fdS)

@@ -39,15 +39,17 @@ El direccionamiento de las ips se hizo con base en las vlans requeridas dentro d
 | ii | 40 VOIP |
 | jj | 50 Native | 
 
-Para la intranet de Madrid se hizo uso del prefijo 2001:1200:A3::/48, el cual se pudo dividir en subredes con base en sus respectivas vlans de la siguiente forma:
+Para la intranet de Bogotá se hizo uso del prefijo 2001:1200:A3::/48, el cual se pudo dividir en subredes con base en sus respectivas vlans de la siguiente forma:
 
 Subred | Hosts | Dirección
  --- | --- | ---
 Guest | 2 | 2001:1200:A3:10::/64
 Internal | 2 | 2001:1200:A3:20::/64
-Server-printer | 3 | 2001:1200:30::/64
-VOIP | 1 | 2001:1200:40::/64
+Server-printer | 3 | 2001:1200:A3:30::/64
+VOIP | 1 | 2001:1200:A3:40::/64
+Native | | 2001:1200:A3:50::/64
 
+A su vez, se hizo un proceso similar la intranet de Madrid
 
 
 

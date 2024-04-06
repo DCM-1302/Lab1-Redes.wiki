@@ -84,6 +84,17 @@ Después de la configuración de las VLANs se estableció una comunicación entr
 
 Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se habilitó la función de enrutamiento y se crearon las VLANs de la intranet. Además de esto, se trunkaron los puertos del switch para habilitar la comunicación entre VLANs.
 
+## Conexión entre redes
+
+## DNS
+Para la configuración del servicio DNS se usaron dos servidores que se encuentran en la sección DMZ. Con el DNS Server proveyendo el servicio utilizando la dirección del servidor adyacente, mientras que el otro se encarga de almacenar la página web empresarial y se encuentra dentro de la subred de DNS 
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f67489b4-bbbc-42a0-b287-5bc80f85469b)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/9da21d42-d493-4792-a7dd-d3c29148c352)
+
+## Access Lists
+
 # Resultados y Análisis
 **Prueba de conectividad:**
 Método HTTP:

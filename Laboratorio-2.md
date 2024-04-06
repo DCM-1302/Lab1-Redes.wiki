@@ -20,7 +20,7 @@ El procedimiento inicial, consiste en la creación de la tabla de direcciones IP
 ## Nuestra topología de Red:
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f3670711-7bad-4f70-97cd-6f441e66f262)
 
-## Direccionamiento
+## Subneteo
 El diseño cuenta tanto con espacios en ipv6 como en ipv4. El direccionamiento en ipv6 se hizo con base en las vlans requeridas dentro del documento, las cuales actuarán más que nada dentro de las intranets de Bogotá y Madrid respectivamente:
 
 | VLAN | Descripción |
@@ -63,12 +63,24 @@ Para la ipv4, la cual ocurre más que nada dentro del espacio de internet, se no
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/6f3cb9de-2f15-4d09-ad2a-6b9f8f50032b)
 
+## Direccionamiento
 Para configurar cada switch se utilizó el comando "configure terminal" para iniciar la configuración. Luego, se crearon las VLANs utilizando el comando "vlan xx" y se nombraron acorde al documento. También se configuraron los puertos del Switch haciendo uso de los comandos "switchport mode trunk/access" y "switchport access vlan xx".
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7741f60e-d123-4fb7-b0bb-2d247f6573e2)
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/cfc06a24-fd2a-4d08-bd79-bf8fc68244b4)
 
+## DHCP
+
+# Resultados
+## Prueba de conectividad:
+Método HTTP:
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/cfa16bdd-3811-430e-80e6-0e1dedd4a6fe)
+
+Método HTTPS:
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/a97904d9-82d3-4ecc-8032-d882784f7cf7)
 
 
 

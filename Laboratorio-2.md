@@ -1,3 +1,4 @@
+
 # Introducción
 En la siguiente práctica de administración de redes del segundo corte abordaremos la coexistencia de redes IPv6 y IPv4 en el ámbito empresarial. En esta actividad, se estudiarán los servicios ofrecidos por ambos protocolos, se evaluarán los métodos de migración entre IPv4 e IPv6, se realizará la configuración de dispositivos como routers y switches, y se analizará el tráfico generado durante la simulación.
 
@@ -12,3 +13,6 @@ En la siguiente práctica de administración de redes del segundo corte abordare
 * Sustentar los resultados obtenidos en la práctica por medio de un video.
 * Presentar una documentación del desarrollo del laboratorio en Bitbucket/Github.
 
+# 
+### Video y Configuraciones
+[Config Switches lab2.txt](https://github.com/DCM-1302/Lab1-Redes/files/14891798/Config.Switches.lab2.txt)

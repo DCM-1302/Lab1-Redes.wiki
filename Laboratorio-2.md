@@ -87,7 +87,20 @@ Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se h
 ## Conexión entre redes
 Se conectaron las dos redes a través del protocolo OSPF. Utilizando este tanto en los routers cercanos a las intranets como a los representantes de la internet. Utilizamos el comando "int tunnel xx" para crear un túnel ipv6 en la red ipv4 que emplea el internet.
 
-![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f535ca61-fc8a-4390-8fa0-0ebff21fa04e)
+* Intranets
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/eb11b4c2-06fa-4461-999f-9f1298e2a0bd)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/82b83090-ce99-47d8-b4f5-2a2aaae871cf)
+
+* Internet
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/e7f313f6-ee72-48ee-b559-1d57726a3eb2)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7ef183de-2401-4f94-871e-ee84d06a1348)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/6479b1bf-b686-4dcb-94c4-27ea57ce0fd5)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/31af8948-4686-450c-985f-e5fb58c0cd99)
 
 
 ## DNS

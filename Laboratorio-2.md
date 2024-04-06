@@ -77,12 +77,15 @@ Para la asignación de ips se utilizó un servidor DHCPv6. En este se asignaron 
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/741e3302-d199-4433-b319-0492852444e8)
 
-## Direccionamiento
-Después de la configuración de las VLANs se estableció una comunicación entre las intranets creadas. Para la intranet de Bogotá, se hizo uso de un solo router, en el cual se configuraron las VLANs de la intranet haciendo uso de los comandos “ipv6 unicast-routing” para habilitar el uso de ipv6 y “encapsulation dot1q xx” para crear una subinterfaz para cada VLAN, y también permitiendo la comunicación entre ellas.
+## Comunicación entre VLANs
+Después de la configuración de las VLANs se estableció una comunicación entre las intranets creadas. Para la intranet de Bogotá, se hizo uso de un solo router, en el cual se configuraron las VLANs de la intranet haciendo uso del comando "ipv6 unicast-routing" para habilitar el uso de ipv6 y los comandos "int fa0/1.xx" "encapsulation dot1q xx" para permitir la comunicación entre ellas.
 
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/0645a7a0-0c13-42f1-baee-4addd266a0e1)
 
-# Resultados
-## Prueba de conectividad:
+Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se habilitó la función de enrutamiento y se crearon las VLANs de la intranet. Además de esto, se trunkaron los puertos del switch para habilitar la comunicación entre VLANs.
+
+# Resultados y Análisis
+**Prueba de conectividad:**
 Método HTTP:
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/cfa16bdd-3811-430e-80e6-0e1dedd4a6fe)
@@ -91,8 +94,23 @@ Método HTTPS:
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/a97904d9-82d3-4ecc-8032-d882784f7cf7)
 
+# Respuestas a las preguntas en la sección de procedimiento
+¿Qué  método(s)de  asignación  se  deben configurar?  ¿En  qué  terminales  se  deben  configurar  los
+servicios requeridos?
+* En el contexto de la asignación de direcciones en IPv6, se considera utilizar métodos como DHCPv6 con  el debido “estado” esta elección se fundamenta en la necesidad de especificar manualmente la dirección del servidor DNS y otros parámetros importantes, en lugar de depender únicamente de las capacidades de cálculo del enrutador para esta tarea. Al emplear DHCPv6 con estado, se tiene un mayor control y personalización sobre la configuración de la red, garantizando la correcta asignación de direcciones y la optimización de los recursos disponibles.
 
+¿Dónde se deben ubicar los ACLs?
+* Lo más cercano posible al source
 
+¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP)
+y/o rutas estáticas y redistribución entre protocolos?
+
+* Para establecer la interconexión de VLANs en la red, es necesario configurar los ospf  en el switch y el protocolo MLS (Multilayer Switching) en las interfaces fa0/1-3 o 0/1-2. Además, se implementa el protocolo EIGRP en todos los routers; específicamente, se utiliza EIGRPv6 para IPv6 y la versión estándar de EIGRP para IPv4. Esta elección se basa en la familiaridad y similitud de EIGRP con OSPF en los routers, lo que facilita la configuración y administración de los protocolos de enrutamiento.
+* En el caso del MLS que no admite EIGRP, se configura OSPF en este dispositivo para garantizar la conectividad y enrutamiento adecuados dentro de la red. Además, se realiza la redistribución de rutas en el router designado como R2-esp, que actúa como un puente entre los protocolos de enrutamiento IPv4 e IPv6, asegurando una integración efectiva y coherente entre ambos entornos de red.
+
+# Retos
+
+# Conclusiones
 
 
 # 

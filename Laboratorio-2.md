@@ -21,6 +21,35 @@ El procedimiento inicial, consiste en la creación de la tabla de direcciones IP
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f3670711-7bad-4f70-97cd-6f441e66f262)
 
 ## Direccionamiento
+El direccionamiento de las ips se hizo con base en las vlans requeridas dentro del documento, las cuales actuarán más que nada dentro de las intranets de Bogotá y Madrid respectivamente:
+
+| VLAN | Descripción |
+| --- | --- | 
+| aa | 10 Guest(PC 1-3) |
+| bb | 20 Internal (PC 2-4) |
+| cc | 30 Server-Printer |
+| dd | 40 VOIP |
+| ee | 50 Native | 
+
+| VLAN | Descripción |
+| --- | --- | 
+| ff | 10 Guest(PC 5-8) |
+| gg | 20 Internal (PC 6-7) |
+| hh | 30 Server-Printer |
+| ii | 40 VOIP |
+| jj | 50 Native | 
+
+Para la intranet de Madrid se hizo uso del prefijo 2001:1200:A3::/48, el cual se pudo dividir en subredes con base en sus respectivas vlans de la siguiente forma:
+
+Subred | Hosts | Dirección
+ --- | --- | ---
+Guest | 2 | 2001:1200:A3:10::/64
+Internal | 2 | 2001:1200:A3:20::/64
+Server-printer | 3 | 2001:1200:30::/64
+VOIP | 1 | 2001:1200:40::/64
+
+
+
 
 
 # 

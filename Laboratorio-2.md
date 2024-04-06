@@ -94,6 +94,7 @@ Se conectaron las dos redes a través del protocolo OSPF. Utilizando este tanto 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/82b83090-ce99-47d8-b4f5-2a2aaae871cf)
 
 * Internet
+
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/e7f313f6-ee72-48ee-b559-1d57726a3eb2)
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7ef183de-2401-4f94-871e-ee84d06a1348)
@@ -150,6 +151,17 @@ y/o rutas estáticas y redistribución entre protocolos?
 Para concluir, el manejo de las conexiones ipv4 con ipv6 resultaron exitosas gracias a que se ha implementado el método de subnetting tanto en IPv6 como en IPv4 con el fin de mejorar la administración de direcciones IP en nuestra red. Esta práctica garantiza una asignación más eficiente de direcciones y simplifica la comunicación entre dispositivos ubicados en las sedes y en cada una de las vlans e intranets para garantizar un buen funcionamiento de toda la topología de la red empresarial.
 
 Este ejercicio no solo ha demostrado nuestra capacidad para diseñar y administrar redes empresariales de forma eficiente, sino que también ha resaltado la importancia de adaptarse a las necesidades cambiantes de la empresa y aprovechar las tecnologías más actuales para mejorar la comunicación y la eficiencia operativa. La experiencia adquirida en este laboratorio refuerza nuestra confianza en abordar desafíos similares en entornos empresariales futuros, manteniendo un enfoque proactivo y orientado a resultados.
+
+# Referencias
+* cisco, “Implementing Tunneling for IPv6”, April 18, 2012, Implementing Tunneling for IPv6  [Support] - Cisco Systems  (última navegacion 27 de marzo de 2024)
+
+* Cisco press, “IPv6 Translation and Tunneling Technologies”, Jun 26, 2013, [IPv6 Translation and Tunneling Technologies > | Cisco Press](https://www.ciscopress.com/articles/article.asp?p=2104947) (ultima navegacion 24 de marzo de 2024)
+
+* Steven Urbani, "Tunneling Router ipv6 To ipv4 With Packet Tracer," YouTube, [Online]. Available: https://www.youtube.com/watch?v=QhaXHiO5G3Y. (último acceso 26 de marzo del 2024)
+
+* Cisco press, “Manually Configured IPv6 over IPv4 Tunnels”, date: unknown, [Manually Configured IPv6 over IPv4 Tunnels (cisco.com)](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/configuration/xe-3s/ir-xe-3s-book/ip6-man-tunls-xe.pdf)  (ultima navegacion 24 de marzo de 2024)
+
+* Anonimo “Labs: Configuring 6to4 Tunnels”, date: unknown, [Zadani_Route_Lab_2015-11-26.pdf (muni.cz)](https://is.muni.cz/el/1433/podzim2015/PV244/um/59277800/Zadani_Route_Lab_2015-11-26.pdf) (ultima navegacion 2 de abril de 2024)
 
 # 
 ### Video y Configuraciones

@@ -1,0 +1,14 @@
+# Introducción
+En la siguiente práctica de administración de redes del segundo corte abordaremos la coexistencia de redes IPv6 y IPv4 en el ámbito empresarial. En esta actividad, se estudiarán los servicios ofrecidos por ambos protocolos, se evaluarán los métodos de migración entre IPv4 e IPv6, se realizará la configuración de dispositivos como routers y switches, y se analizará el tráfico generado durante la simulación.
+
+# Objetivos
+* Recordar los conceptos relacionados con redes LAN-WAN y routing IPv6 e IPv4.
+* Construir una red empresarial basada en IPv6 e IPv4 utilizando subnetting.
+* Configurar servicios de red IPv6 en la red empresarial.
+* Implementar métodos de migración.
+* Reconocer y configurar los protocolos dinámicos OSPFv2, OSPFv3, EIGRP y EIGRPv6 en las interfaces requeridas para el enrutamiento de paquetes IP dentro de la red empresarial e Internet.
+* Configurar el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
+* Simular y analizar el flujo de datos del servicio HTTP a través de la red empresarial.
+* Sustentar los resultados obtenidos en la práctica por medio de un video.
+* Presentar una documentación del desarrollo del laboratorio en Bitbucket/Github.
+

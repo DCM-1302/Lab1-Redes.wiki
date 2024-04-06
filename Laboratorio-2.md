@@ -21,7 +21,7 @@ El procedimiento inicial, consiste en la creación de la tabla de direcciones IP
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f3670711-7bad-4f70-97cd-6f441e66f262)
 
 ## Direccionamiento
-El direccionamiento de las ips se hizo con base en las vlans requeridas dentro del documento, las cuales actuarán más que nada dentro de las intranets de Bogotá y Madrid respectivamente:
+El diseño cuenta tanto con espacios en ipv6 como en ipv4. El direccionamiento en ipv6 se hizo con base en las vlans requeridas dentro del documento, las cuales actuarán más que nada dentro de las intranets de Bogotá y Madrid respectivamente:
 
 | VLAN | Descripción |
 | --- | --- | 
@@ -49,7 +49,22 @@ Server-printer | 3 | 2001:1200:A3:30::/64
 VOIP | 1 | 2001:1200:A3:40::/64
 Native | | 2001:1200:A3:50::/64
 
-A su vez, se hizo un proceso similar la intranet de Madrid
+A su vez, se hizo un proceso similar la intranet de Madrid, cuyo prefijo es el 2001:1200:B3::/48
+
+Subred | Hosts | Dirección
+ --- | --- | ---
+Guest | 2 | 2001:1200:B3:10::/64
+Internal | 2 | 2001:1200:B3:20::/64
+Server-printer | 3 | 2001:1200:B3:30::/64
+VOIP | 1 | 2001:1200:B3:40::/64
+Native | | 2001:1200:B3:50::/64
+
+Para la ipv4, la cual ocurre más que nada dentro del espacio de internet, se nos dio la dirección 192.0.3.0/24, la cual fue subneteada con base en las conexiones entre cada router como se ve en la siguiente tabla:
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/6f3cb9de-2f15-4d09-ad2a-6b9f8f50032b)
+
+
+
 
 
 

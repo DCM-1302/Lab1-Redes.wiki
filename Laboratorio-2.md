@@ -85,6 +85,10 @@ Después de la configuración de las VLANs se estableció una comunicación entr
 Para la intranet de Madrid se usó fue un switch multicapas. Dentro de este se habilitó la función de enrutamiento y se crearon las VLANs de la intranet. Además de esto, se trunkaron los puertos del switch para habilitar la comunicación entre VLANs.
 
 ## Conexión entre redes
+Se conectaron las dos redes a través del protocolo OSPF. Utilizando este tanto en los routers cercanos a las intranets como a los representantes de la internet. Utilizamos el comando "int tunnel xx" para crear un túnel ipv6 en la red ipv4 que emplea el internet.
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/f535ca61-fc8a-4390-8fa0-0ebff21fa04e)
+
 
 ## DNS
 Para la configuración del servicio DNS se usaron dos servidores que se encuentran en la sección DMZ. Con el DNS Server proveyendo el servicio utilizando la dirección del servidor adyacente, mientras que el otro se encarga de almacenar la página web empresarial y se encuentra dentro de la subred de DNS 

@@ -70,7 +70,16 @@ Para configurar cada switch se utilizó el comando "configure terminal" para ini
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/cfc06a24-fd2a-4d08-bd79-bf8fc68244b4)
 
-## DHCP
+## DHCPv6
+Para la asignación de ips se utilizó un servidor DHCPv6. En este se asignaron la GUA y el servidor DNS. Después, se configuraron los PCs para que soliciten automáticamente una dirección ipv6
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/a0057853-68b8-4e97-adfe-fd2830cbfbc8)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/741e3302-d199-4433-b319-0492852444e8)
+
+
+Después de la configuración de las VLANs se estableció una comunicación entre las intranets creadas. Para la intranet de Bogotá, se hizo uso de un solo router, en el cual se configuraron las VLANs de la intranet haciendo uso de los comandos “ipv6 unicast-routing” y “encapsulation dot1q xx” para crear una subinterfaz para cada VLAN, y también permitiendo la comunicación entre ellas.
+
 
 # Resultados
 ## Prueba de conectividad:

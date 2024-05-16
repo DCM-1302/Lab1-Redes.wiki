@@ -70,6 +70,11 @@ HTTPS:
 # Conclusiones
 Para concluir, el manejo de la seguridad en una red empresarial ha resultado siendo un éxito. Esto gracias a que se ha implementado un servidor SNMP para poder gestionar las intranets además de la creación de una vpn con criptografía entre las dos intranets. Esta práctica garantiza poder asegurar mejor la integridad de los paquetes que se envíen entre vlans, además de eso mejora el proceso de autenticación de esos paquetes.
 
+Primeramente para la parte 1 de esta práctica es necesario mencionar que  en el desarrollo de esta práctica se permitía vincular todo concepto básico desde las bases de las redes de telecomunicaciones hasta lo visto relacionado a los conceptos de ciberseguridad a la vez que esta práctica nos permite tener una visión más amplia de que la seguridad en las redes corporales requieren más que una simple configuración en un solo dispositivo y que además, en esta práctica se resalto mucho la importancia de proteger nuestra información y de cómo es que no siempre estamos incluso gestionando nuestra misma red de hogar de forma inadecuada o de precauciones a tener en cuenta de cómo ciertos peligros en la red pueden afectarnos en distintas redes públicas.
+
+Refiriéndonos a la segunda parte de la práctica en el software de mininet pudimos comprender una metodología completamente distinta a la hora de trabajar con las redes informáticas ya que se sintió como una experiencia única como si vinculamos los conceptos aprendidos en programación y materias relacionadas a bases de datos con los conceptos aprendidos en redes y comunicación de datos y administración de redes, a la vez que con el software mynet las configuraciones de red se pueden realizar de forma más dinámica y eficiente sin la necesidad de la dependencia a la hora de hacer la respectiva revisión de cada dispositivo en una topología de red en el caso del software de cisco packet tracer.
+
+
 # Referencias
 * Miguel Barrera Pérez, Neider Serrato Losada, Elisa Rojas, Giovani Mancilla Gaona, (2019), ESTADO DEL ARTE EN REDES DEFINIDAS POR SOFTWARE (SDN),
 https://repository.udistrital.edu.co/bitstream/handle/11349/15613/BarreraPerezMiguelAngel2018.pdf?sequence=1

@@ -46,13 +46,21 @@ Luego se us√≥ el protocolo IPsec para generar el propio protocolo de encriptaci√
 [Escrito]
 
 # Resultados
-Conectividad:
+### Conectividad:
+HTTP:
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/b7600b00-7313-4aef-ab25-2b71d6c3ca1f)
 
 HTTPS:
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/063d3e98-198b-429b-a55c-8346c9cd1376)
+### SNMP:
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/c58cfba1-dbee-4524-aa6c-1007cdc7600f)
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/840c9bd7-2c41-4eee-80ca-f9cddcb28755)
+
+PC6:
 
 # Retos
 

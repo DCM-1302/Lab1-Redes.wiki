@@ -1,5 +1,5 @@
 # Introducción
-En la siguiente práctica de administración de redes del último corte abordaremos la seguridad de redes IPv6 y IPv4 en el ámbito empresarial. En esta actividad, se estudiarán los servicios ofrecidos por ambos protocolos, se evaluarán los métodos de migración entre IPv4 e IPv6, se realizará la configuración de dispositivos como routers y switches, y se analizará el tráfico generado durante la simulación.
+En la siguiente práctica de administración de redes del último corte abordaremos la seguridad de redes IPv6 y IPv4 en el ámbito empresarial. En esta actividad, se estudiarán los servicios ofrecidos para la protección de red, se realizará la configuración de dispositivos como routers y switches, y se analizará el tráfico generado durante la simulación.
 
 # Objetivos
 * Recordar los conceptos relacionados con redes LAN-WAN y routing IPv6 e IPv4.
@@ -16,7 +16,13 @@ En la siguiente práctica de administración de redes del último corte abordare
 * Presentar una documentación del desarrollo del laboratorio en Bitbucket/github.
 
 # Metodología
+El procedimiento inicial se hace modificando la topología creada en el Laboratorio 2, a la cual se le añadirán los protocolos de seguridad indicados. La 
+topología se generará en las plataformas Cisco Packet Tracer y Mininet. Este diseño usará enrutadores 2811 y conmutadores 2960, junto con la inclusión de servidores, teléfonos IP e impresoras. 
+
+## Topología
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7c907a08-af84-45eb-8e9d-5d4595c3dd25)
+
+
 
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)

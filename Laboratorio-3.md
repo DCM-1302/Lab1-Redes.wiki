@@ -37,7 +37,7 @@ Para asegurar la seguridad de la red, más allá del servicio OSPF, se creó una
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/53a2a011-00d9-4015-8e2d-adc42a44a852)
 
-Luego se usó el protocolo IPsec para generar el propio protocolo de encriptación dentro de los routers. Esto se hizo usando los comandos "
+Luego se usó el protocolo IPsec para generar el propio protocolo de encriptación dentro de los routers. Esto se hizo usando los comandos "crypto ipsec transform-set" y "crypto map"
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/3da7c865-06e7-45f8-9046-4398984e4cd5)
 
@@ -45,6 +45,12 @@ Luego se usó el protocolo IPsec para generar el propio protocolo de encriptaci�
 # Parte 2
 [Escrito]
 
+# Resultados
+Conectividad:
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/b7600b00-7313-4aef-ab25-2b71d6c3ca1f)
+
+HTTPS:
 # Retos
 
 # Conclusiones
@@ -54,3 +60,6 @@ Para concluir
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)
 
 [Video](https://youtu.be/mYAuxIzt6Mg?si=AbwAJY4u5sNpl6Bg)
+
+[mininet](https://github.com/DCM-1302/Lab1-Redes/files/15329471/mininet.lab3.redes.txt)
+

@@ -51,6 +51,9 @@ Conectividad:
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/b7600b00-7313-4aef-ab25-2b71d6c3ca1f)
 
 HTTPS:
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/063d3e98-198b-429b-a55c-8346c9cd1376)
+
 # Retos
 
 # Conclusiones

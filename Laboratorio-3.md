@@ -33,11 +33,22 @@ Para la configuración de los acl se usaron los routers más cercanos a cada int
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/e74a3550-72cd-487b-9a8d-75f93ff61ccf)
 
 ## VPN
-Para asegurar la seguridad de la red, más allá del servicio OSPF, se creó una VPN entre las dos intranets. Primero se utilizó el protocolo ISAKMP, haciendo uso de los comandos "crypto isakmp policy"
+Para asegurar la seguridad de la red, más allá del servicio OSPF, se creó una VPN entre las dos intranets. Primero se utilizó el protocolo ISAKMP, haciendo uso del comando "crypto isakmp policy 10" para generar y gestionar las llaves entre los dos routers. Además de esto, se añadieron las específicaciones "encryption" y "hash" para activar los protocolos de encriptación AES y MD5 respectivamente, con los cuales se puede asegurar la integridad y autenticación de los paquetes.
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/53a2a011-00d9-4015-8e2d-adc42a44a852)
 
-Luego se usó el protocolo IPsec
+Luego se usó el protocolo IPsec para generar el propio protocolo de encriptación dentro de los routers. Esto se hizo usando los comandos "
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/3da7c865-06e7-45f8-9046-4398984e4cd5)
+
+
+# Parte 2
+[Escrito]
+
+# Retos
+
+# Conclusiones
+Para concluir
 
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)

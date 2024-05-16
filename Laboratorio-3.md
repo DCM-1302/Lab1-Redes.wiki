@@ -23,7 +23,16 @@ topología se generará en las plataformas Cisco Packet Tracer y Mininet. Este d
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7c907a08-af84-45eb-8e9d-5d4595c3dd25)
 
 ## Servidor SNMP
-Para configurar el protocolo SNMP dentro de cada intranet, se usaron los switches más cercanos a la conexión a internet. Esto se hizo a través de los comandos "snmp-server community xxx ro" y "snmp-server community xxx rw".  
+Para configurar el protocolo SNMP dentro de cada intranet, se usaron los switches más cercanos a la conexión a internet. Esto se hizo a través de los comandos "snmp-server community xxx ro" y "snmp-server community xxx rw" para poder activar un canal tanto de lectura como de  lectura como de escritura.
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/10b84652-fa7a-4481-a4de-69e9cd1fd42b)
+
+## Access List
+Para la configuración de los acl se usaron los routers más cercanos a cada intranet, es decir, R1_BOG y el R2_ESP. Utilizando el comando “access-list 100 deny tcp” y “access-list permit tcp” se configuró el acceso al IP del servidor web, permitiendo así la filtración de los paquetes que se envían dependiendo del puerto y tipo de vlan. Además se usó el comando “permit any any” para que el resto de paquetes que no se incluyan en esta regla puedan fluir sin problemas. Además de eso se añadió el comando  "deny udp" para poder restringir el acceso de vlans ajenas al servidor SNMP
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/e74a3550-72cd-487b-9a8d-75f93ff61ccf)
+
+## 
 
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)

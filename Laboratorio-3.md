@@ -33,7 +33,11 @@ Para la configuración de los acl se usaron los routers más cercanos a cada int
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/e74a3550-72cd-487b-9a8d-75f93ff61ccf)
 
 ## VPN
-Para asegurar la seguridad de la red, más allá del servicio OSPF, se creó una VPN entre las dos intranets. 
+Para asegurar la seguridad de la red, más allá del servicio OSPF, se creó una VPN entre las dos intranets. Primero se utilizó el protocolo ISAKMP, haciendo uso de los comandos "crypto isakmp policy"
+
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/53a2a011-00d9-4015-8e2d-adc42a44a852)
+
+Luego se usó el protocolo IPsec
 
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)

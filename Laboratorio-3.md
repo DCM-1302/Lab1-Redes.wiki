@@ -67,6 +67,17 @@ HTTPS:
 # Conclusiones
 Para concluir, el manejo de la seguridad en una red empresarial ha resultado siendo un éxito. Esto gracias a que se ha implementado un servidor SNMP para poder gestionar las intranets además de la creación de una vpn con criptografía entre las dos intranets. Esta práctica garantiza poder asegurar mejor la integridad de los paquetes que se envíen entre vlans, además de eso mejora el proceso de autenticación de esos paquetes.
 
+# Referencias
+* Miguel Barrera Pérez, Neider Serrato Losada, Elisa Rojas, Giovani Mancilla Gaona, (2019), ESTADO DEL ARTE EN REDES DEFINIDAS POR SOFTWARE (SDN),
+https://repository.udistrital.edu.co/bitstream/handle/11349/15613/BarreraPerezMiguelAngel2018.pdf?sequence=1
+* Diego R. Rodríguez Herlein, Carlos A. Talay, Claudia N. González, (2020), Explorando las redes definidas por software (SDN),
+https://sedici.unlp.edu.ar/bitstream/handle/10915/103546/Documento_completo.pdf?sequence=1
+* Luis Miguel Amaya Fariño, Juan Fernando Arroyo Pizarro, Mónica Jaramillo Infante, Alfredo Tumbaco Reyes, Bolívar Mendoza Morán, (2022), SDN Redes Definidas por Software usando MiniNet,
+http://scielo.senescyt.gob.ec/scielo.php?pid=S1390-76972022000200048&script=sci_arttext
+* B. Valencia, S. Santacruz, L.Y. Becerra y J.J. Padilla, (2021), Mininet: una herramienta versátil para emulación y prototipado de Redes Definidas por Software,
+http://www.scielo.org.co/scielo.php?pid=s1909-83672015000100009&script=sci_arttext
+
+
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)
 

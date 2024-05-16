@@ -43,7 +43,8 @@ Luego se us√≥ el protocolo IPsec para generar el propio protocolo de encriptaci√
 
 
 # Parte 2
-[Escrito]
+[Escrito](https://github.com/DCM-1302/Lab1-Redes/files/15330029/Las.redes.definidas.por.software.escrito.docx)
+
 
 # Resultados
 ### Conectividad:

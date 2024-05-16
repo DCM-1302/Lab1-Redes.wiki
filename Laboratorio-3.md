@@ -1,1 +1,24 @@
-![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/69fd254d-b8cd-4f17-9a66-46984f309ab1)
+# Introducción
+En la siguiente práctica de administración de redes del último corte abordaremos la seguridad de redes IPv6 y IPv4 en el ámbito empresarial. En esta actividad, se estudiarán los servicios ofrecidos por ambos protocolos, se evaluarán los métodos de migración entre IPv4 e IPv6, se realizará la configuración de dispositivos como routers y switches, y se analizará el tráfico generado durante la simulación.
+
+# Objetivos
+* Recordar los conceptos relacionados con redes LAN-WAN y routing IPv6 e IPv4.
+* Construir una red empresarial basada en IPv6 e IPv4 utilizando subnetting.
+* Configurar servicios de red IPv6 stateless DHCPv6, SLAAC, ACL en la red empresarial.
+* Implementar los métodos de migración Dual Stack y Tunneling (VPN IPsec).
+* Reconocer  y  configurar  los  protocolos  dinámicos  OSPFv2,  OSPFv3,  EIGRP  y  EIGRPv6  en  las  interfaces requeridas para el enrutamiento de paquetes IP dentro la red empresarial e Internet.
+* Configurar el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
+* Configurar los servicios informáticos para la gestión de redes SNMP.
+* Analizar el flujo de datos de los servicios HTTP, DNS y SNMP a través de la red empresarial.
+* Explicar el paradigma de redes SDN y su diferencia con el paradigma tradicional.
+* Emular una red empresarial en el emulador SDN Mininet.
+* Sustentar los resultados obtenidos en la práctica por medio de un video.
+* Presentar una documentación del desarrollo del laboratorio en Bitbucket/github.
+
+# Metodología
+![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7c907a08-af84-45eb-8e9d-5d4595c3dd25)
+
+### Video y configuraciones
+[Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)
+
+[Video]

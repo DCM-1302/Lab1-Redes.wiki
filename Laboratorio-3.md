@@ -22,7 +22,8 @@ topología se generará en las plataformas Cisco Packet Tracer y Mininet. Este d
 ## Topología
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/7c907a08-af84-45eb-8e9d-5d4595c3dd25)
 
-
+## Servidor SNMP
+Para configurar el protocolo SNMP dentro de cada intranet, se usaron los switches más cercanos a la conexión a internet. Esto se hizo a través de los comandos "snmp-server community xxx ro" y "snmp-server community xxx rw".  
 
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)

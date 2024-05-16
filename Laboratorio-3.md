@@ -63,6 +63,9 @@ HTTPS:
 
 
 # Retos
+* Los principales retos que se presentaron a la hora de implementar la seguridad en la topología de red empresarial primeramente consistían en la implementación de las comunidades y de las listas de acceso para estas mismas junto con los comandos para dar o denegar los permisos dentro de cada vlan intranet tanto para intranet BOG e intranet MAD ya que principalmente  había que plantear unos protocolos relacionados a los get y set  y estos protocolos había que utilizar varios comandos de encriptación complejos y de autenticidad para validar cada una de las pcs en la topología para cada intranet y así impedir más tráfico de red de la vlan vecina a la otra.
+
+* Otro de los retos presentados sucedió a la hora de trabajar con las obtenciones de las variables ya que se tuvo que hacer una investigación para la configuración en cada router que permitiera interconectar los mensajes además de permitirle observar cada característica de cada dispositivo que se encuentre conectado a esa respectiva VLan así como ver sus parametros de conexion, direccionamiento ip, hora de conexión y el tiempo que lleva encendido el dispositivo de ese usuario.
 
 # Conclusiones
 Para concluir, el manejo de la seguridad en una red empresarial ha resultado siendo un éxito. Esto gracias a que se ha implementado un servidor SNMP para poder gestionar las intranets además de la creación de una vpn con criptografía entre las dos intranets. Esta práctica garantiza poder asegurar mejor la integridad de los paquetes que se envíen entre vlans, además de eso mejora el proceso de autenticación de esos paquetes.

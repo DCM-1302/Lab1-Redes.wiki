@@ -60,12 +60,11 @@ HTTPS:
 
 ![image](https://github.com/DCM-1302/Lab1-Redes/assets/124814673/840c9bd7-2c41-4eee-80ca-f9cddcb28755)
 
-PC6:
 
 # Retos
 
 # Conclusiones
-Para concluir
+Para concluir, el manejo de la seguridad en una red empresarial ha resultado siendo un éxito. Esto gracias a que se ha implementado un servidor SNMP para poder gestionar las intranets además de la creación de una vpn con criptografía entre las dos intranets. Esta práctica garantiza poder asegurar mejor la integridad de los paquetes que se envíen entre vlans, además de eso mejora el proceso de autenticación de esos paquetes.
 
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)

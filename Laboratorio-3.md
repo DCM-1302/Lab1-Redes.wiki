@@ -37,4 +37,4 @@ Para la configuración de los acl se usaron los routers más cercanos a cada int
 ### Video y configuraciones
 [Config Switches final.txt](https://github.com/DCM-1302/Lab1-Redes/files/15327972/Config.Switches.final.txt)
 
-[Video]
+[Video](https://youtu.be/mYAuxIzt6Mg?si=AbwAJY4u5sNpl6Bg)
